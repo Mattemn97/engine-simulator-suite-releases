@@ -2,7 +2,9 @@
 
 Banco prova motore virtuale: simulazione fisica in tempo reale, pannelli live su più schermi, automazione delle prove.
 
-Questo repository contiene solo gli installer. L'applicazione installata controlla qui le nuove versioni e si aggiorna da sola.
+**▶ Presentazione, schermate e numeri della validazione: [mattemn97.github.io/engine-simulator-suite-releases](https://mattemn97.github.io/engine-simulator-suite-releases/)**
+
+Questo repository contiene gli installer e il sito di presentazione (`sito/`). L'applicazione installata controlla qui le nuove versioni e si aggiorna da sola.
 
 ## Scarica l'ultima versione
 
@@ -26,3 +28,7 @@ Le versioni fino alla 0.10 cercavano gli aggiornamenti in un altro repository: s
 ## Novità
 
 Le note di ogni versione sono nella pagina della sua [release](https://github.com/Mattemn97/engine-simulator-suite-releases/releases).
+
+## Sito
+
+La pagina sta in `sito/` e si pubblica da sola su GitHub Pages a ogni push su `main`. I numeri in `sito/dati/` si rigenerano dalla validazione della suite con `python sito/strumenti/metriche.py <cartella docs/validation della suite>`.

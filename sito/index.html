@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Engine Simulator Suite · un banco prova motore sul tuo PC</title>
+    <meta
+      name="description"
+      content="Engine Simulator Suite è un banco prova motore virtuale gratuito per Windows, macOS e Linux: accendi, dai gas, carica il freno e guarda coppia, potenza e ciclo indicato in tempo reale. Con 269 controlli di validazione pubblicati."
+    />
+    <meta property="og:title" content="Engine Simulator Suite · un banco prova motore sul tuo PC" />
+    <meta
+      property="og:description"
+      content="Accendi, dai gas, carica il freno. Un banco prova motore virtuale gratuito, con i numeri della validazione pubblicati per intero."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="img/banco-scuro.jpg" />
+    <meta name="theme-color" content="#0f1113" />
+    <link rel="icon" href="icona.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="stile.css" />
+  </head>
+  <body>
+    <a class="salta" href="#contenuto">Vai al contenuto</a>
+    <header class="testata">
+      <div class="larghezza testata-riga">
+        <a class="marchio" href="#">
+          <img src="icona.svg" alt="" width="30" height="30" />
+          <span>Engine Simulator <em>Suite</em></span>
+        </a>
+        <nav aria-label="Sezioni">
+          <a href="#cosa">Cosa fa</a>
+          <a href="#numeri">I numeri</a>
+          <a href="#pro">Pro</a>
+          <a class="nav-scarica" href="#scarica">Scarica</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenuto">
+      <section class="eroe">
+        <div class="larghezza">
+          <p class="occhiello"><span class="spia" aria-hidden="true"></span> Gratis · Windows, macOS, Linux · versione 0.14.0</p>
+          <h1>Un banco prova motore.<br />Sul tuo PC.</h1>
+          <p class="sottotitolo">
+            Inserisci l'accensione, tieni premuto l'avviamento, apri la farfalla e carica il freno. Engine Simulator
+            Suite calcola il motore scoppio per scoppio, grado per grado, e ti mostra coppia, potenza, pressione in
+            camera e temperature come al banco vero. Senza benzina, senza rumore, senza rompere niente.
+          </p>
+          <div class="azioni">
+            <a class="bottone primario" href="#scarica">Scarica gratis</a>
+            <a class="bottone" href="#numeri">Quanto è affidabile?</a>
+          </div>
+          <dl class="contatori" id="contatori">
+            <div><dt>casi di validazione</dt><dd data-metrica="casi">64</dd></div>
+            <div><dt>controlli automatici</dt><dd data-metrica="controlli">269</dd></div>
+            <div><dt>fuori tolleranza</dt><dd data-metrica="fuori">0</dd></div>
+            <div><dt>entro il 5 % del riferimento</dt><dd data-metrica="verdi">145 su 148</dd></div>
+          </dl>
+          <figure class="cornice eroe-immagine">
+            <picture>
+              <source srcset="img/banco-chiaro.jpg" media="(prefers-color-scheme: light)" />
+              <img
+                src="img/banco-scuro.jpg"
+                width="1600"
+                height="960"
+                alt="Il banco di Engine Simulator Suite con il motore a 4000 giri e farfalla al 100 %: 190 N·m, 79,6 kW, grafico di regime e coppia e ciclo indicato del cilindro 1"
+              />
+            </picture>
+            <figcaption>
+              Schermata vera della 0.14.0: 2.0 aspirato di riferimento a 4000 giri e farfalla tutta aperta, 190 N·m e
+              79,6 kW. Il ciclo indicato in basso è il diagramma pressione-volume del cilindro 1.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="cosa" class="sezione">
+        <div class="larghezza">
+          <h2>Cosa ci puoi fare</h2>
+          <p class="intro">
+            È nato come banco prova per chi studia e sviluppa motori, ma è anche il modo più divertente per capire
+            cosa succede dentro un cilindro. Qualche idea per cominciare:
+          </p>
+          <div class="schede">
+            <article class="scheda">
+              <span class="tag">gioca</span>
+              <h3>Avvialo e tiralo al limite</h3>
+              <p>Avviamento, minimo, farfalla, fuori giri: le protezioni tagliano l'accensione come al banco vero.</p>
+            </article>
+            <article class="scheda">
+              <span class="tag">gioca</span>
+              <h3>17 motori di partenza</h3>
+              <p>Dal monocilindrico 450 da competizione al V8 5.0, passando per turbo benzina, diesel e boxer.</p>
+            </article>
+            <article class="scheda">
+              <span class="tag">gioca</span>
+              <h3>Cambia combustibile</h3>
+              <p>Benzina, metanolo, etanolo, E85, metano, gasolio, idrogeno: coppia, consumi ed emissioni cambiano davvero.</p>
+            </article>
+            <article class="scheda">
+              <span class="tag">gioca</span>
+              <h3>Turbo e compressore</h3>
+              <p>Wastegate, valvola di sfiato, ritardo del turbo e pompaggio in rilascio, da vedere sui pannelli live.</p>
+            </article>
+            <article class="scheda">
+              <span class="tag">studia</span>
+              <h3>Pannelli su più schermi</h3>
+              <p>Grafici, letture e ciclo indicato in pannelli da trascinare e staccare su un altro monitor.</p>
+            </article>
+            <article class="scheda">
+              <span class="tag">studia</span>
+              <h3>Prove automatiche</h3>
+              <p>La curva di piena potenza a passi, senza codice, o uno script; in batch su più motori, in parallelo.</p>
+            </article>
+            <article class="scheda">
+              <span class="tag">studia</span>
+              <h3>Solutore stazionario e mappe</h3>
+              <p>Punti di funzionamento a convergenza e mappe regimi × carichi, con la stessa fisica del banco live.</p>
+            </article>
+            <article class="scheda">
+              <span class="tag">studia</span>
+              <h3>Calibrazione sui tuoi dati</h3>
+              <p>Carica misure vere e il programma regola fino a sei parametri finché il modello le riproduce.</p>
+            </article>
+          </div>
+          <p class="nota">
+            In più: emissioni (NOx, HC e fumo), guasti dei sensori, correzioni di potenza ISO 1585, SAE J1349 e DIN
+            70020, accesso dagli altri PC della rete, API per programmi esterni, backup e registro delle attività.
+          </p>
+        </div>
+      </section>
+
+      <section id="numeri" class="sezione numeri">
+        <div class="larghezza">
+          <h2>Quanto ci si può fidare dei numeri</h2>
+          <p class="intro">
+            Un simulatore vale quanto la sua validazione, quindi ogni rilascio passa una suite di esperimenti numerici
+            confrontati con soluzioni analitiche, tabelle di letteratura e motori veri. Qui c'è tutto, compreso
+            quello che ancora non torna.
+          </p>
+
+          <div class="riquadri">
+            <div class="riquadro">
+              <p class="riquadro-titolo">Fuori tolleranza</p>
+              <p class="riquadro-valore" data-metrica="fuori">0</p>
+              <p class="riquadro-nota">su <span data-metrica="controlli">269</span> controlli della 0.14.0</p>
+            </div>
+            <div class="riquadro">
+              <p class="riquadro-titolo">Scostamento mediano</p>
+              <p class="riquadro-valore" data-metrica="mediano">0,03 %</p>
+              <p class="riquadro-nota">sui 148 controlli con un valore atteso</p>
+            </div>
+            <div class="riquadro">
+              <p class="riquadro-titolo">Coppia contro un motore vero</p>
+              <p class="riquadro-valore">2,8 %</p>
+              <p class="riquadro-nota">errore assoluto medio su 36 regimi, senza taratura</p>
+            </div>
+            <div class="riquadro">
+              <p class="riquadro-titolo">Velocità di calcolo</p>
+              <p class="riquadro-valore" data-metrica="tempo-reale">1,7 ×</p>
+              <p class="riquadro-nota">il tempo reale, a 4500 giri e piena farfalla</p>
+            </div>
+          </div>
+
+          <article class="pannello">
+            <header class="pannello-testa">
+              <div>
+                <h3>Release dopo release, nessun passo indietro</h3>
+                <p>
+                  Controlli per versione, colorati per quanto il risultato si scosta dal riferimento. Un controllo che
+                  peggiora blocca il rilascio finché non è spiegato.
+                </p>
+              </div>
+              <button type="button" class="vista-tabella" data-tabella="grafico-storico">Mostra tabella</button>
+            </header>
+            <div class="legenda" aria-hidden="true">
+              <span><i class="campione verde"></i>sotto il 5 %</span>
+              <span><i class="campione giallo"></i>dal 5 al 10 %</span>
+              <span><i class="campione rosso"></i>oltre il 10 %</span>
+              <span><i class="campione grigio"></i>intervallo o limite, senza valore atteso</span>
+            </div>
+            <div class="grafico" id="grafico-storico" role="img" aria-label="Controlli di validazione per versione"></div>
+          </article>
+
+          <article class="pannello">
+            <header class="pannello-testa">
+              <div>
+                <h3>Davanti a un motore vero, senza taratura</h3>
+                <p>
+                  Coppia a pieno carico di un 2.0 benzina aspirato da 13:1, misurata da un laboratorio pubblico (EPA),
+                  contro il modello con solo i dati pubblicati. La fascia è il ±5 % della misura.
+                </p>
+              </div>
+              <button type="button" class="vista-tabella" data-tabella="grafico-coppia">Mostra tabella</button>
+            </header>
+            <div class="legenda" aria-hidden="true">
+              <span><i class="campione linea misura"></i>misurata al banco</span>
+              <span><i class="campione linea modello"></i>Engine Simulator Suite</span>
+              <span><i class="campione fascia"></i>±5 % della misura</span>
+            </div>
+            <div class="grafico" id="grafico-coppia" role="img" aria-label="Coppia misurata e simulata in funzione del regime"></div>
+            <p class="nota">
+              La gobba tra 1900 e 2300 giri è l'accordatura del collettore 4-2-1 del motore vero: il modello tratta i
+              condotti senza onde di pressione e non la può vedere. È esattamente quello che toglie la gasdinamica 1D
+              della versione Pro.
+            </p>
+          </article>
+
+          <div class="due-colonne">
+            <article class="pannello">
+              <h3>Il confronto completo</h3>
+              <div class="scorre senza-bordo">
+              <table class="tabella" id="tabella-confronto">
+                <thead>
+                  <tr><th scope="col">Grandezza</th><th scope="col">Risultato</th><th scope="col">Giudizio</th></tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+              </div>
+              <p class="nota" id="fonte-confronto"></p>
+            </article>
+            <article class="pannello">
+              <h3>Per area della fisica</h3>
+              <div class="grafico aree" id="grafico-aree" role="img" aria-label="Controlli per area della fisica"></div>
+            </article>
+          </div>
+
+          <article class="pannello">
+            <h3>Quello che ancora non torna</h3>
+            <p>I soli tre controlli fuori dal verde nella 0.14.0, con la spiegazione che il rilascio richiede.</p>
+            <ul class="limiti" id="limiti"></ul>
+          </article>
+
+          <article class="pannello">
+            <header class="pannello-testa">
+              <div>
+                <h3>Esplora tutti i 269 controlli</h3>
+                <p>Valore calcolato, riferimento e fonte di ogni controllo della 0.14.0.</p>
+              </div>
+            </header>
+            <div class="filtri">
+              <label>Area <select id="filtro-area"><option value="">Tutte</option></select></label>
+              <label>Cerca <input id="filtro-testo" type="search" placeholder="cp, detonazione, NOx…" /></label>
+              <p id="filtro-conteggio" class="nota" aria-live="polite"></p>
+            </div>
+            <div class="scorre">
+              <table class="tabella" id="tabella-controlli">
+                <thead>
+                  <tr>
+                    <th scope="col">Caso</th>
+                    <th scope="col">Controllo</th>
+                    <th scope="col">Valore</th>
+                    <th scope="col">Riferimento</th>
+                    <th scope="col">Scostamento</th>
+                    <th scope="col">Fonte</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </article>
+
+          <div class="scaricabili">
+            <h3>Scarica le metriche</h3>
+            <ul>
+              <li><a href="dati/validazione-0.14.0.csv" download>validazione-0.14.0.csv</a> <span>tutti i 269 controlli, con riferimento e fonte</span></li>
+              <li><a href="dati/storico-validazione.csv" download>storico-validazione.csv</a> <span>conteggi per versione, dalla 0.3.0 alla 0.14.0</span></li>
+              <li><a href="dati/confronto-motore-reale.csv" download>confronto-motore-reale.csv</a> <span>curva di coppia misurata e simulata</span></li>
+              <li><a href="dati/metriche.json" download>metriche.json</a> <span>tutto insieme, per i tuoi script</span></li>
+              <li>
+                <a href="https://github.com/Mattemn97/engine-simulator-suite-releases/releases/download/v0.14.0/ess-docs-0.14.0.zip">ess-docs-0.14.0.zip</a>
+                <span>il pacchetto documentale: rapporto, storico, Fisica contro realtà, manuali</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="pro" class="sezione pro">
+        <div class="larghezza">
+          <p class="occhiello"><span class="spia arancio" aria-hidden="true"></span> In sviluppo</p>
+          <h2>Ti piace? Aspetta di vedere la Pro.</h2>
+          <p class="intro">
+            Engine Simulator Suite è il prototipo che ha dimostrato che l'idea funziona. Engine Simulator Pro è il
+            prodotto: riscritto da zero in C++ per i team di ingegneria, con la stessa ossessione per i numeri
+            verificati.
+          </p>
+          <div class="confronto-versioni">
+            <div class="colonna suite">
+              <h3>Suite <span>oggi, gratis</span></h3>
+              <ul>
+                <li>Fisica in TypeScript</li>
+                <li>Circa 2 volte il tempo reale</li>
+                <li>Condotti a parametri concentrati</li>
+                <li>Interfaccia web in Electron</li>
+                <li>64 casi di validazione</li>
+              </ul>
+            </div>
+            <div class="colonna pro-col">
+              <h3>Pro <span>in arrivo</span></h3>
+              <ul>
+                <li>Fisica in C++20, server e app desktop nativa in C#</li>
+                <li>Circa 14 volte il tempo reale nelle prime misure del nuovo nucleo</li>
+                <li>Gasdinamica 1D: le onde di pressione nei condotti, quelle che spostano il picco di coppia</li>
+                <li>Combustione a due zone e predittiva turbolenta, dissociazione all'equilibrio</li>
+                <li>Validazione che non si ritocca: il motore di riferimento non si cambia per far tornare un caso</li>
+              </ul>
+            </div>
+          </div>
+          <p class="nota">
+            La Pro avrà una demo gratuita e moduli a pagamento. Non ci sono ancora date: esce quando i numeri sono
+            quelli giusti.
+          </p>
+          <div class="azioni">
+            <a class="bottone primario" href="https://github.com/Mattemn97/engine-simulator-suite-releases">Segui il progetto su GitHub</a>
+            <a class="bottone" href="#scarica">Intanto prova la Suite</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="scarica" class="sezione">
+        <div class="larghezza">
+          <h2>Scarica Engine Simulator Suite 0.14.0</h2>
+          <p class="intro">Gratis, senza account. L'applicazione controlla da sola gli aggiornamenti.</p>
+          <div class="schede quattro">
+            <a class="scheda download" href="https://github.com/Mattemn97/engine-simulator-suite-releases/releases/download/v0.14.0/engine-simulator-suite-0.14.0-win-x64.exe">
+              <h3>Windows</h3>
+              <p>10 e 11, 64 bit · .exe</p>
+              <p class="nota">Se SmartScreen avvisa: Ulteriori informazioni, poi Esegui comunque (l'installer non è ancora firmato).</p>
+            </a>
+            <a class="scheda download" href="https://github.com/Mattemn97/engine-simulator-suite-releases/releases/download/v0.14.0/engine-simulator-suite-0.14.0-mac-arm64.dmg">
+              <h3>macOS Apple Silicon</h3>
+              <p>M1 e successivi · .dmg</p>
+              <p class="nota">Trascina l'app in Applicazioni; al primo avvio clic destro, poi Apri.</p>
+            </a>
+            <a class="scheda download" href="https://github.com/Mattemn97/engine-simulator-suite-releases/releases/download/v0.14.0/engine-simulator-suite-0.14.0-mac-x64.dmg">
+              <h3>macOS Intel</h3>
+              <p>64 bit · .dmg</p>
+              <p class="nota">Come sopra: l'app non è firmata.</p>
+            </a>
+            <a class="scheda download" href="https://github.com/Mattemn97/engine-simulator-suite-releases/releases/download/v0.14.0/engine-simulator-suite-0.14.0-linux-x86_64.AppImage">
+              <h3>Linux</h3>
+              <p>64 bit · AppImage</p>
+              <p class="nota"><code>chmod +x</code> sul file, poi avvialo.</p>
+            </a>
+          </div>
+          <p class="nota">
+            Tutte le versioni e le note sono nelle <a href="https://github.com/Mattemn97/engine-simulator-suite-releases/releases">release</a>.
+            I numeri sono calcolati da un modello: vanno bene per studiare, confrontare e capire, non per certificare
+            un motore.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="piede">
+      <div class="larghezza piede-riga">
+        <p>Engine Simulator Suite · di Matteo Filippini</p>
+        <p>
+          I nomi dei motori citati come fonte dei dati appartengono ai rispettivi proprietari; il progetto non è
+          affiliato con loro.
+        </p>
+      </div>
+    </footer>
+    <script src="sito.js" defer></script>
+  </body>
+</html>

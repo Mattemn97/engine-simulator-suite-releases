@@ -1,0 +1,270 @@
+﻿area;caso;controllo;valore;unita;atteso;minimo;massimo;tolleranza_relativa;tolleranza_assoluta;scostamento_pct;colore;esito;riferimento;fonte
+Termodinamica;Calori specifici ed entalpie delle specie;cp N₂ a 1000 K;1169.5102297960245;J/(kg·K);1167.2271127389035;;;0.005;;0.196;verde;ok;1167.2 ± 0.5 % J/(kg·K);NIST-JANAF Thermochemical Tables, 4ª ed. (1998)
+Termodinamica;Calori specifici ed entalpie delle specie;cp O₂ a 1000 K;1090.1338312182595;J/(kg·K);1089.7283648136804;;;0.005;;0.037;verde;ok;1089.7 ± 0.5 % J/(kg·K);NIST-JANAF Thermochemical Tables, 4ª ed. (1998)
+Termodinamica;Calori specifici ed entalpie delle specie;cp CO₂ a 1000 K;1234.2986022474238;J/(kg·K);1234.006294095593;;;0.005;;0.024;verde;ok;1234 ± 0.5 % J/(kg·K);NIST-JANAF Thermochemical Tables, 4ª ed. (1998)
+Termodinamica;Calori specifici ed entalpie delle specie;cp H₂O a 1000 K;2292.2066214556767;J/(kg·K);2290.7220981300316;;;0.005;;0.065;verde;ok;2290.7 ± 0.5 % J/(kg·K);NIST-JANAF Thermochemical Tables, 4ª ed. (1998)
+Termodinamica;Calori specifici ed entalpie delle specie;cp Ar;520.3303430805823;J/(kg·K);520.3264243516572;;;0.002;;0.001;verde;ok;520.33 ± 0.2 % J/(kg·K);NIST-JANAF Thermochemical Tables, 4ª ed. (1998)
+Termodinamica;Calori specifici ed entalpie delle specie;h − h₂₉₈ N₂ a 1000 K;766.3628870219947;kJ/kg;766.1690476700436;;;0.005;;0.025;verde;ok;766.17 ± 0.5 % kJ/kg;NIST-JANAF Thermochemical Tables, 4ª ed. (1998)
+Termodinamica;Calori specifici ed entalpie delle specie;h − h₂₉₈ CO₂ a 1000 K;758.8603635852152;kJ/kg;758.8588827412262;;;0.005;;0.0;verde;ok;758.86 ± 0.5 % kJ/kg;NIST-JANAF Thermochemical Tables, 4ª ed. (1998)
+Termodinamica;Calori specifici ed entalpie delle specie;h − h₂₉₈ H₂O a 1000 K;1443.3589743364503;kJ/kg;1443.2193116065916;;;0.005;;0.01;verde;ok;1443.2 ± 0.5 % kJ/kg;NIST-JANAF Thermochemical Tables, 4ª ed. (1998)
+Termodinamica;Calori specifici ed entalpie delle specie;h − h₂₉₈ N₂ a 2000 K;2003.7138415051893;kJ/kg;2003.933831666274;;;0.005;;-0.011;verde;ok;2003.9 ± 0.5 % kJ/kg;NIST-JANAF Thermochemical Tables, 4ª ed. (1998)
+Termodinamica;Proprietà dell’aria;Costante R dell’aria;287.04480024653765;J/(kg·K);287.05;;;0.001;;-0.002;verde;ok;287.05 ± 0.1 % J/(kg·K);ISO 2533 (aria standard)
+Termodinamica;Proprietà dell’aria;cp a 300 K;1003.5008368303564;J/(kg·K);1005.7;;;0.004;;-0.219;verde;ok;1005.7 ± 0.4 % J/(kg·K);Incropera, Fundamentals of Heat and Mass Transfer, tab. A.4
+Termodinamica;Proprietà dell’aria;cp a 1000 K;1142.8525265987291;J/(kg·K);1141;;;0.006;;0.162;verde;ok;1141 ± 0.6 % J/(kg·K);Incropera, tab. A.4
+Termodinamica;Proprietà dell’aria;γ a 300 K;1.400645378905892;;1.4;;;0.003;;0.046;verde;ok;1.4 ± 0.3 %;Valore standard per l’aria
+Termodinamica;Stechiometria e combustione della benzina;AFR stechiometrico;14.610548122644225;;14.6;;;;0.15;0.072;verde;ok;14.6 ± 0.15;Heywood, tab. D.4 (benzina)
+Termodinamica;Stechiometria e combustione della benzina;Combustibile bruciato a λ = 1;0;;0;;;;1e-09;0.0;verde;ok;0 ± 1.000e-9;Stechiometria
+Termodinamica;Stechiometria e combustione della benzina;Energia liberata / (m_f · PCI);1.0014105814652758;;1;;;0.005;;0.141;verde;ok;1 ± 0.5 %;Primo principio (differenza ΔnRT ≤ 0,5 %)
+Termodinamica;Stechiometria e combustione della benzina;T adiabatica a volume costante, combustione completa;2985.3218956838873;K;;2700;3200;;;;;ok;2700 … 3200 K;Heywood, cap. 4 (senza dissociazione è più alta dei ~2800 K di equilibrio)
+Flusso;Efflusso da orifizio;Fattore critico Ψ* (γ = 1,4);0.6847314563772704;;0.6847;;;0.001;;0.005;verde;ok;0.6847 ± 0.1 %;Anderson, Modern Compressible Flow, cap. 5
+Flusso;Efflusso da orifizio;Rapporto di pressione critico;0.5282817877171742;;0.5283;;;0.001;;-0.003;verde;ok;0.5283 ± 0.1 %;Anderson, cap. 5
+Flusso;Efflusso da orifizio;Portata subsonica (pr = 0,75);0.041247230194205536;kg/s;0.041247230194205536;;;1e-09;;0.0;verde;ok;0.041247 ± 1.000e-7 % kg/s;Equazione dell’efflusso isentropico
+Flusso;Efflusso da orifizio;Salto alla linearizzazione;0.002994109110699878;;;;0.005;;;;;ok;≤ 0.005;Requisito numerico
+Flusso;Svuotamento di un serbatoio (soluzione analitica);Pressione al tempo t;299999.66575684946;Pa;300742.3149499439;;;0.01;;-0.247;verde;ok;300740 ± 1 % Pa;Soluzione analitica dello svuotamento isentropico
+Flusso;Svuotamento di un serbatoio (soluzione analitica);Temperatura isentropica;212.26304764874433;K;212.59600418392154;;;0.01;;-0.157;verde;ok;212.6 ± 1 % K;T/T₀ = (p/p₀)^((γ−1)/γ)
+Flusso;Riempimento di un serbatoio vuoto;Temperatura finale;419.0422226702777;K;420;;;0.01;;-0.228;verde;ok;420 ± 1 % K;Riempimento adiabatico: T = γ·T₀ (Çengel, Thermodynamics, cap. 5)
+Banco;Bilancio energetico dell’albero;Lavoro / energia cinetica;0.9999999999999887;;1;;;0.005;;-0.0;verde;ok;1 ± 0.5 %;Teorema dell’energia cinetica
+Banco;Risposta del freno a un gradino di velocità;Regime finale;2999.9999999999995;rpm;3000;;;0.005;;-0.0;verde;ok;3000 ± 0.5 % rpm;Requisito di controllo (spec 0006)
+Banco;Risposta del freno a un gradino di velocità;Sovraelongazione;0.034562661333725826;;;;0.1;;;;;ok;≤ 0.1;Requisito di controllo
+Banco;Risposta del freno a un gradino di velocità;Tempo di assestamento al 2 %;0.33000000000000007;s;;;3;;;;;ok;≤ 3 s;Requisito di controllo
+Banco;Frequenza propria torsionale del giunto;Frequenza propria;12.732365673542143;Hz;12.732395447351628;;;0.005;;-0.0;verde;ok;12.732 ± 0.5 % Hz;Oscillatore a due masse (soluzione analitica)
+Banco;Risposta dell’attuatore della farfalla;Tempo al 63,2 %;0.04;s;0.04;;;0.03;;0.0;verde;ok;0.04 ± 3 % s;Sistema del primo ordine
+Banco;Tenuta del regime con il motore acceso;Regime medio;3000.002538986415;rpm;3000;;;0.005;;0.0;verde;ok;3000 ± 0.5 % rpm;Requisito AC-2 (spec 0009)
+Banco;Tenuta del regime con il motore acceso;Scostamento massimo istantaneo;23.722675334971882;rpm;;;150;;;;;ok;≤ 150 rpm;Pulsazione da scoppi attesa con giunto elastico
+Banco;Intervento delle protezioni per fuori giri;Intervento;1;;1;;;;0;0.0;verde;ok;1 ± 0;AC-6
+Banco;Intervento delle protezioni per fuori giri;Motivo registrato (1 = fuori giri);1;;1;;;;0;0.0;verde;ok;1 ± 0;AC-6
+Banco;Intervento delle protezioni per fuori giri;Regime al momento dell’intervento;5208.936322263314;rpm;;;5300;;;;;ok;≤ 5300 rpm;Intervento entro 50 ms dal superamento
+Banco;Intervento delle protezioni per fuori giri;Accensione bloccata durante l’intervento;0;;0;;;;0;0.0;verde;ok;0 ± 0;AC-6
+Banco;Intervento delle protezioni per fuori giri;Ripristino rifiutato con regime alto;2;;2;;;;0;0.0;verde;ok;2 ± 0;AC-6
+Banco;Intervento delle protezioni per fuori giri;Stato dopo il ripristino a motore fermo;0;;0;;;;0;0.0;verde;ok;0 ± 0;AC-6
+Banco;Intervento delle protezioni per fuori giri;Eventi registrati;4;;;3;;;;;;ok;≥ 3;Intervento, rifiuto, ripristino
+Motore;Bilanci di massa ed energia del motore;Errore del bilancio energetico;2.431386222967674e-16;;;;1e-09;;;;;ok;≤ 1.000e-9;Primo principio
+Motore;Bilanci di massa ed energia del motore;Errore del bilancio di massa;1.1465251258076177e-14;;;;1e-09;;;;;ok;≤ 1.000e-9;Conservazione della massa
+Motore;Bilanci di massa ed energia del motore;λ allo scarico rispetto all’obiettivo;0.880766284356802;;0.8800000000000001;;;0.01;;0.087;verde;ok;0.88 ± 1 %;Conservazione delle specie
+Motore;Motore trascinato;Esponente politropico apparente (aria);1.3721181427007518;;;1.3;1.4;;;;;ok;1.3 … 1.4;"Heywood, Internal Combustion Engine Fundamentals (1988), par. 9.2; aria pura da trascinato ≈ 1,37"
+Motore;Motore trascinato;Riduzione rispetto all’isentropica (scambio termico);0.009521038839912954;;;0;0.08;;;;;ok;0 … 0.08;Le pareti sottraggono calore: n < n isentropico
+Motore;Motore trascinato;IMEP netta da trascinato;-0.14999421396183096;bar;;-0.8;0;;;;;ok;-0.8 … 0 bar;Heywood, Internal Combustion Engine Fundamentals (1988), cap. 13 (perdite di pompaggio e termiche)
+Motore;Confronto con un integratore di ciclo chiuso indipendente;Lavoro del ciclo chiuso;636.6385774499001;J;633.0676116400483;;;0.02;;0.564;verde;ok;633.07 ± 2 % J;Integratore di riferimento a passo 1 µs
+Motore;Confronto con un integratore di ciclo chiuso indipendente;Pressione massima;61.68230386602545;bar;61.75313129169467;;;0.02;;-0.115;verde;ok;61.753 ± 2 % bar;Integratore di riferimento a passo 1 µs
+Motore;Limite del ciclo combustibile aria;Rendimento del ciclo ideale a r = 10;0.4754775956669402;;;0.46;0.54;;;;;ok;0.46 … 0.54;"Heywood, Internal Combustion Engine Fundamentals (1988), fig. 5-9: 0,47 con dissociazione; senza dissociazione qualche punto in più"
+Motore;Limite del ciclo combustibile aria;Rendimento del modello / ideale sullo stesso tratto;0.9942336535911747;;;0.9;1;;;;;ok;0.9 … 1;Una combustione di durata finita perde qualche punto rispetto al volume costante
+Motore;Plausibilità a pieno carico (4500 giri);Rendimento volumetrico;1.0183321120402173;;;0.85;1.05;;;;;ok;0.85 … 1.05;Heywood, Internal Combustion Engine Fundamentals (1988), fig. 6-9
+Motore;Plausibilità a pieno carico (4500 giri);BMEP;12.009105893180568;bar;;10;13.5;;;;;ok;10 … 13.5 bar;Heywood, Internal Combustion Engine Fundamentals (1988), tab. 2.1
+Motore;Plausibilità a pieno carico (4500 giri);BSFC (λ = 0,88);281.4111670634683;g/kWh;;240;320;;;;;ok;240 … 320 g/kWh;Heywood, Internal Combustion Engine Fundamentals (1988), cap. 15
+Motore;Plausibilità a pieno carico (4500 giri);Pressione massima;67.44425433583666;bar;;50;85;;;;;ok;50 … 85 bar;Heywood, Internal Combustion Engine Fundamentals (1988), cap. 9
+Motore;Plausibilità a pieno carico (4500 giri);Temperatura allo scarico;1101.7081083037715;K;;1000;1250;;;;;ok;1000 … 1250 K;Heywood, Internal Combustion Engine Fundamentals (1988), par. 6.5
+Motore;Plausibilità a pieno carico (4500 giri);Contropressione allo scarico;111.00396864897499;mbar;;50;450;;;;;ok;50 … 450 mbar;Valori tipici di impianti di serie
+Motore;Plausibilità a pieno carico (4500 giri);PMEP;-0.4631395169142896;bar;;-1;0;;;;;ok;-1 … 0 bar;Heywood, Internal Combustion Engine Fundamentals (1988), cap. 13
+Motore;Plausibilità a carico parziale (2000 giri, 2 bar BMEP);BMEP raggiunta;1.9997941892455906;bar;2;;;0.08;;-0.01;verde;ok;2 ± 8 % bar;Punto di prova
+Motore;Plausibilità a carico parziale (2000 giri, 2 bar BMEP);Pressione collettore;0.4264172914748021;bar;;0.3;0.55;;;;;ok;0.3 … 0.55 bar;Heywood, Internal Combustion Engine Fundamentals (1988), cap. 13
+Motore;Plausibilità a carico parziale (2000 giri, 2 bar BMEP);PMEP;-0.5926641679906042;bar;;-0.8;-0.3;;;;;ok;-0.8 … -0.3 bar;Heywood, Internal Combustion Engine Fundamentals (1988), fig. 13-11
+Motore;Plausibilità a carico parziale (2000 giri, 2 bar BMEP);BSFC;441.18212388045697;g/kWh;;320;480;;;;;ok;320 … 480 g/kWh;Heywood, Internal Combustion Engine Fundamentals (1988), fig. 15-3
+Motore;Avviamento e minimo;Tempo di avviamento;0.41200000000000003;s;;;2;;;;;ok;≤ 2 s;Requisito di prodotto
+Motore;Avviamento e minimo;Regime di minimo (media su 2 s);746.7363534470032;rpm;750;;;;60;-0.435;verde;ok;750 ± 60 rpm;Obiettivo della centralina
+Motore;Avviamento e minimo;Pressione collettore al minimo;0.2491260224402688;bar;;0.2;0.5;;;;;ok;0.2 … 0.5 bar;Heywood, Internal Combustion Engine Fundamentals (1988), cap. 13
+Motore;Avviamento e minimo;Consumo al minimo;0.5716617626123547;kg/h;;0.35;1.1;;;;;ok;0.35 … 1.1 kg/h;Valori tipici per motori di 2 litri a caldo
+Motore;Curva a piena farfalla contro il catalogo;Coppia massima;193.1689289960621;N·m;187;;;0.1;;3.299;verde;ok;187 ± 10 % N·m;Mazda3 2.0 (2004), dati di omologazione del motore MZR LF
+Motore;Curva a piena farfalla contro il catalogo;Regime della coppia massima;3500;rpm;4500;;;;1000;-22.222;rosso;ok;4500 ± 1000 rpm;Mazda3 2.0 (2004), dati di omologazione del motore MZR LF
+Motore;Curva a piena farfalla contro il catalogo;Potenza massima;104.49284760023889;kW;110;;;0.1;;-5.007;giallo;ok;110 ± 10 % kW;Mazda3 2.0 (2004), dati di omologazione del motore MZR LF
+Motore;Tendenza alla detonazione;Indice a 1500 giri;1.2594616246234764;;;1;4;;;;;ok;1 … 4;Heywood, Internal Combustion Engine Fundamentals (1988), par. 9.6
+Motore;Tendenza alla detonazione;Indice a 5500 giri;0.7652961943042497;;;0.2;1;;;;;ok;0.2 … 1;Heywood, Internal Combustion Engine Fundamentals (1988), par. 9.6
+Prestazioni di calcolo;Velocità di calcolo;Fattore di tempo reale;1.6673431967265355;×;;0.75;;;;;;ok;≥ 0.75 ×;Requisito: almeno tempo reale sul PC del banco (margine per macchine di CI più lente)
+Termica del motore;Viscosità dell’olio (Walther, ASTM D341);ν a 40 °C;60.99999999999979;cSt;61;;;1e-06;;-0.0;verde;ok;61 ± 1.000e-4 % cSt;Punto di taratura (scheda tecnica 5W-30 tipica)
+Termica del motore;Viscosità dell’olio (Walther, ASTM D341);ν a 100 °C;10.499999999999991;cSt;10.5;;;1e-06;;-0.0;verde;ok;10.5 ± 1.000e-4 % cSt;Punto di taratura (scheda tecnica 5W-30 tipica)
+Termica del motore;Viscosità dell’olio (Walther, ASTM D341);ν a 20 °C;153.90299129458816;cSt;;120;190;;;;;ok;120 … 190 cSt;Oli 5W-30 commerciali: circa 130–180 cSt a 20 °C
+Termica del motore;Viscosità dell’olio (Walther, ASTM D341);ν a 0 °C;518.5629788845364;cSt;;380;700;;;;;ok;380 … 700 cSt;Oli 5W-30 commerciali: circa 400–650 cSt a 0 °C
+Termica del motore;Bilancio energetico della rete termica;ΔU / (Q entrato − Q uscito);0.999999999999984;;1;;;0.005;;-0.0;verde;ok;1 ± 0.5 %;Primo principio per un sistema chiuso
+Termica del motore;Riscaldamento da freddo e regolazione del condizionamento;Coppia al punto di carico;51.47956663007758;N·m;;25;90;;;;;ok;25 … 90 N·m;Carico moderato per un 2.0 aspirato (circa un quarto della coppia massima)
+Termica del motore;Riscaldamento da freddo e regolazione del condizionamento;Tempo da 20 °C a 80 °C del liquido;4.15;min;;3;15;;;;;ok;3 … 15 min;Riscaldamento tipico di un 2.0 a carico moderato: alcuni minuti (cicli di omologazione a freddo)
+Termica del motore;Riscaldamento da freddo e regolazione del condizionamento;Liquido dopo l’apertura del termostato;89.99999997329417;°C;90;;;;1;-0.0;verde;ok;90 ± 1 °C;Setpoint del condizionamento (AC-2)
+Termica del motore;Riscaldamento da freddo e regolazione del condizionamento;Olio a regime;97.55432483739042;°C;;90;115;;;;;ok;90 … 115 °C;Olio tipicamente 5–20 °C sopra il liquido a carico moderato
+Termica del motore;Gradino del setpoint del liquido;Temperatura finale;99.99998065222769;°C;100;;;;0.5;-0.0;verde;ok;100 ± 0.5 °C;Regolatore PI senza errore a regime
+Termica del motore;Gradino del setpoint del liquido;Sovraelongazione;0.8634529607805916;K;;;3;;;;;ok;≤ 3 K;Requisito di regolazione (AC-3)
+Termica del motore;Gradino del setpoint del liquido;Tempo di assestamento entro ±1 K;29;s;;;300;;;;;ok;≤ 300 s;Gruppi di condizionamento commerciali: minuti per gradini di 10 K
+Termica del motore;Motore freddo: attrito, coppia e consumo;FMEP senza accessori: 20 °C / 90 °C;1.7774425537464607;;;1.5;2.5;;;;;ok;1.5 … 2.5;Shayler et al., SAE 2005-01-1654: attrito a 20 °C circa doppio che a caldo
+Termica del motore;Motore freddo: attrito, coppia e consumo;Coppia a freddo / a caldo;0.7515101738406265;;;0.6;0.99;;;;;ok;0.6 … 0.99;Più attrito e più calore alle pareti a parità di farfalla
+Termica del motore;Motore freddo: attrito, coppia e consumo;Consumo specifico a freddo / a caldo;1.3306410118483238;;;1.02;1.6;;;;;ok;1.02 … 1.6;Avviamenti a freddo: consumo maggiore del 10–40 % nei primi minuti
+Termica del motore;Motore freddo: attrito, coppia e consumo;Aumento del liquido nei primi 3,5 s a freddo;1.519658587517199;K;;0.005;2;;;;;ok;0.005 … 2 K;Riscaldamento lento ma positivo (capacità di alcune decine di kJ/K)
+Misure e ambiente;Pressione di vapore saturo;p_s a 0 °C;611.21;Pa;611.2;;;0.003;;0.002;verde;ok;611.2 ± 0.3 % Pa;IAPWS-95, tabelle del vapore saturo (Wagner e Pruß, 2002)
+Misure e ambiente;Pressione di vapore saturo;p_s a 10 °C;1227.8601695778727;Pa;1228.2;;;0.003;;-0.028;verde;ok;1228.2 ± 0.3 % Pa;IAPWS-95, tabelle del vapore saturo (Wagner e Pruß, 2002)
+Misure e ambiente;Pressione di vapore saturo;p_s a 25 °C;3168.531412275435;Pa;3169.9;;;0.003;;-0.043;verde;ok;3169.9 ± 0.3 % Pa;IAPWS-95, tabelle del vapore saturo (Wagner e Pruß, 2002)
+Misure e ambiente;Pressione di vapore saturo;p_s a 40 °C;7382.359604898609;Pa;7385.1;;;0.003;;-0.037;verde;ok;7385.1 ± 0.3 % Pa;IAPWS-95, tabelle del vapore saturo (Wagner e Pruß, 2002)
+Misure e ambiente;Pressione di vapore saturo;p_s a 50 °C;12349.403510283219;Pa;12352;;;0.003;;-0.021;verde;ok;12352 ± 0.3 % Pa;IAPWS-95, tabelle del vapore saturo (Wagner e Pruß, 2002)
+Misure e ambiente;Fattori di correzione delle norme;ISO 1585 a 99 kPa secchi e 25 °C;1;;1;;;1e-12;;0.0;verde;ok;1 ± 1.000e-10 %;ISO 1585, condizioni di riferimento
+Misure e ambiente;Fattori di correzione delle norme;SAE J1349 a 99 kPa secchi e 25 °C;1;;1;;;1e-12;;0.0;verde;ok;1 ± 1.000e-10 %;SAE J1349 (2004), condizioni di riferimento
+Misure e ambiente;Fattori di correzione delle norme;DIN 70020 a 1013 mbar e 20 °C;1;;1;;;1e-12;;0.0;verde;ok;1 ± 1.000e-10 %;DIN 70020, condizioni di riferimento
+Misure e ambiente;Fattori di correzione delle norme;ISO / SAE a 94 kPa secchi e 30 °C;1.0015860914536356;;1;;;0.015;;0.159;verde;ok;1 ± 1.5 %;Le due norme correggono in modo simile vicino alle condizioni di riferimento
+Misure e ambiente;Fattori di correzione delle norme;ISO 1585 diesel a 99 kPa secchi e 25 °C, turbo a 55 mg/(L·ciclo);1;;1;;;1e-12;;0.0;verde;ok;1 ± 1.000e-10 %;ISO 1585, CEE 80/1269: fa = 1 alle condizioni di riferimento, qualunque fm
+Misure e ambiente;Fattori di correzione delle norme;ISO 1585 diesel aspirato a 95 kPa secchi e 35 °C, 60 mg/(L·ciclo);1.0682074422670094;;1.06821;;;0.0002;;-0.0;verde;ok;1.0682 ± 0.02 %;ISO 1585, CEE 80/1269: αd = fa^fm, fa dei motori aspirati
+Misure e ambiente;Fattori di correzione delle norme;ISO 1585 diesel turbo a 95 kPa secchi e 35 °C sotto 40 mg/(L·ciclo);1.0240168250532848;;1.02402;;;0.0002;;-0.0;verde;ok;1.024 ± 0.02 %;ISO 1585, CEE 80/1269: fm = 0,3 sotto 40 mg/(L·ciclo), fa dei turbo
+Misure e ambiente;Fattori di correzione delle norme;Validità ISO a 80 kPa e 40 °C (attesa: fuori campo);0;;0;;;;0;0.0;verde;ok;0 ± 0;ISO 1585: valida per 0,93 ≤ α ≤ 1,07
+Misure e ambiente;Coerenza delle misure con il modello;Consumo orario misurato / modello (media su 2 s);0.999172658792125;;1;;;0.005;;-0.083;verde;ok;1 ± 0.5 %;Misuratore senza errore sistematico, a regime
+Misure e ambiente;Coerenza delle misure con il modello;Portata d’aria misurata / modello (media su 2 s);1.0000085495649385;;1;;;0.005;;0.001;verde;ok;1 ± 0.5 %;Misuratore senza errore sistematico, a regime
+Misure e ambiente;Coerenza delle misure con il modello;Totalizzatore del combustibile / integrale della portata;1.0000000098519384;;1;;;0.005;;0.0;verde;ok;1 ± 0.5 %;Conservazione della massa
+Misure e ambiente;Coerenza delle misure con il modello;Totalizzatore dell’aria / integrale della portata;1.0000000158762277;;1;;;0.005;;0.0;verde;ok;1 ± 0.5 %;Conservazione della massa
+Misure e ambiente;Coerenza delle misure con il modello;Misura gravimetrica / portata media del modello;1.0000000216047837;;1;;;0.005;;0.0;verde;ok;1 ± 0.5 %;Media su una finestra uguale alla misura
+Misure e ambiente;Effetto dell’ambiente e potenza corretta (ISO 1585);Perdita di potenza al caldo in quota;0.08222647308253339;;;0.05;0.15;;;;;ok;0.05 … 0.15;Il motore aspirato perde potenza con la densità dell’aria (circa 1 % ogni 100 m)
+Misure e ambiente;Effetto dell’ambiente e potenza corretta (ISO 1585);Potenza corretta (30 °C, 970 mbar) / corretta di riferimento;0.9924090259963524;;1;;;0.03;;-0.759;verde;ok;1 ± 3 %;ISO 1585: la correzione riporta la potenza alle condizioni di riferimento
+Misure e ambiente;Effetto dell’ambiente e potenza corretta (ISO 1585);Perdita di potenza con l’80 % di umidità a 25 °C;0.03560778196814984;;;0.015;0.04;;;;;ok;0.015 … 0.04;Il vapore toglie all’aria secca p_v/p ≈ 2,5 % della pressione
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Coppia, 2000 giri, farfalla 30 %;158.2172417333221;;158.81365593625193;;;0.03;;-0.376;verde;ok;158.81 ± 3 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Potenza, 2000 giri, farfalla 30 %;33137.86011786274;;33261.8543186064;;;0.03;;-0.373;verde;ok;33262 ± 3 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;IMEP netta, 2000 giri, farfalla 30 %;1169067.5478320878;;1169475.3282587642;;;0.02;;-0.035;verde;ok;1.169e+6 ± 2 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;BMEP, 2000 giri, farfalla 30 %;994710.4271649711;;998460.078088374;;;0.03;;-0.376;verde;ok;998460 ± 3 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Consumo specifico (BSFC), 2000 giri, farfalla 30 %;7.670306134958225e-08;;7.656984219400919e-08;;;0.03;;0.174;verde;ok;7.657e-8 ± 3 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Rendimento volumetrico, 2000 giri, farfalla 30 %;0.8298894217735863;;0.8316979487861599;;;0.02;;-0.217;verde;ok;0.8317 ± 2 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Portata d’aria, 2000 giri, farfalla 30 %;0.03272383918467834;;0.032797279056461334;;;0.02;;-0.224;verde;ok;0.032797 ± 2 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Pressione nel collettore (MAP), 2000 giri, farfalla 30 %;97544.0334933067;;97537.63476638426;;;0.02;;0.007;verde;ok;97538 ± 2 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;MFB50, 2000 giri, farfalla 30 %;7.9816323471465696;°;8.04745078254709;;;;1.5000000000000002;-0.818;verde;ok;8.0475 ± 1.5 °;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Pressione massima, 2000 giri, farfalla 30 %;5688639.832608719;;5716794.519112446;;;0.04;;-0.492;verde;ok;5.717e+6 ± 4 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Coppia, 4500 giri, piena farfalla;190.87574599455985;;190.82682689392655;;;0.03;;0.026;verde;ok;190.83 ± 3 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Potenza, 4500 giri, piena farfalla;89964.31084148589;;89925.02362165682;;;0.03;;0.044;verde;ok;89925 ± 3 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;IMEP netta, 4500 giri, piena farfalla;1453873.5986996638;;1445276.060447285;;;0.02;;0.595;verde;ok;1.445e+6 ± 2 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;BMEP, 4500 giri, piena farfalla;1200034.1603331938;;1199726.6063716009;;;0.03;;0.026;verde;ok;1.200e+6 ± 3 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Consumo specifico (BSFC), 4500 giri, piena farfalla;7.822348233603271e-08;;7.82370009038893e-08;;;0.03;;-0.017;verde;ok;7.824e-8 ± 3 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Rendimento volumetrico, 4500 giri, piena farfalla;1.0183745669378725;;1.0183579520459232;;;0.02;;0.002;verde;ok;1.0184 ± 2 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Portata d’aria, 4500 giri, piena farfalla;0.0903737173313445;;0.0903582064488266;;;0.02;;0.017;verde;ok;0.090358 ± 2 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Pressione nel collettore (MAP), 4500 giri, piena farfalla;99676.09698341208;;99675.51295781815;;;0.02;;0.001;verde;ok;99676 ± 2 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;MFB50, 4500 giri, piena farfalla;7.953286008514989;°;8.03037522680225;;;;1.5000000000000002;-0.96;verde;ok;8.0304 ± 1.5 °;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Pressione massima, 4500 giri, piena farfalla;6753890.856818688;;6813593.5496495925;;;0.04;;-0.876;verde;ok;6.814e+6 ± 4 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Coppia, 6500 giri, piena farfalla;151.4175179591632;;151.21532807390648;;;0.03;;0.134;verde;ok;151.22 ± 3 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Potenza, 6500 giri, piena farfalla;103110.24029595061;;102929.00882054256;;;0.03;;0.176;verde;ok;102930 ± 3 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;IMEP netta, 6500 giri, piena farfalla;1280182.1501599997;;1267558.6927267858;;;0.02;;0.996;verde;ok;1.268e+6 ± 2 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;BMEP, 6500 giri, piena farfalla;951960.6227448068;;950689.4566890165;;;0.03;;0.134;verde;ok;950690 ± 3 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Consumo specifico (BSFC), 6500 giri, piena farfalla;8.823258010868794e-08;;8.823201706888521e-08;;;0.03;;0.001;verde;ok;8.823e-8 ± 3 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Rendimento volumetrico, 6500 giri, piena farfalla;0.9122705969864666;;0.9110097240631828;;;0.02;;0.138;verde;ok;0.91101 ± 2 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Portata d’aria, 6500 giri, piena farfalla;0.11698479157899448;;0.11677448920800698;;;0.02;;0.18;verde;ok;0.11677 ± 2 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Pressione nel collettore (MAP), 6500 giri, piena farfalla;99993.70047737766;;99998.57701963508;;;0.02;;-0.005;verde;ok;99999 ± 2 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;MFB50, 6500 giri, piena farfalla;7.990102785474824;°;7.996056070126183;;;;1.5000000000000002;-0.074;verde;ok;7.9961 ± 1.5 °;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Solutore stazionario e modello in tempo reale;Pressione massima, 6500 giri, piena farfalla;5938198.89074739;;6020735.240020882;;;0.04;;-1.371;verde;ok;6.021e+6 ± 4 %;Tolleranza dichiarata del solutore (spec 0024)
+Solutore stazionario;Convergenza del passo del solutore;Errore stimato su IMEP;0.0007975990114899267;;;;0.005;;;;;ok;≤ 0.005;Requisito numerico (spec 0024 AC-3)
+Solutore stazionario;Convergenza del passo del solutore;Errore stimato su BMEP;0.00014720001050558355;;;;0.005;;;;;ok;≤ 0.005;Requisito numerico (spec 0024 AC-3)
+Solutore stazionario;Convergenza del passo del solutore;Punto convergito;1;;1;;;;0;0.0;verde;ok;1 ± 0;Criterio di convergenza ciclo su ciclo
+Solutore stazionario;Carico come BMEP obiettivo;BMEP ottenuta;5.024473285474663;bar;5;;;0.005;;0.489;verde;ok;5 ± 0.5 % bar;Precisione dichiarata (spec 0024 AC-2)
+Solutore stazionario;Carico come BMEP obiettivo;Farfalla trovata;0.10559795414455342;;;0.02;0.5;;;;;ok;0.02 … 0.5;Parziale carico: farfalla poco aperta
+Calibrazione;Calibrazione: Mazda MZR 2.0 calibrato sui dati di omologazione;Coppia a 4500 giri, farfalla 100 %;187.0000054873112;;187;;;0.005;;0.0;verde;ok;187 ± 0.5 %;Mazda3 2.0 (2004), dati di omologazione del motore MZR LF
+Calibrazione;Calibrazione: Mazda MZR 2.0 calibrato sui dati di omologazione;Potenza a 6500 giri, farfalla 100 %;110000.00553821774;;110000;;;0.005;;0.0;verde;ok;110000 ± 0.5 %;Mazda3 2.0 (2004), dati di omologazione del motore MZR LF
+Sovralimentazione;Lettura del campo del compressore;Scarto massimo sulla portata nei punti della tabella;0;ratio;;;0.001;;;;;ok;≤ 0.001 ratio;Interpolazione lineare a tratti: nei nodi restituisce i dati
+Sovralimentazione;Lettura del campo del compressore;Scarto massimo sul rendimento nei punti della tabella;0;ratio;;;0.001;;;;;ok;≤ 0.001 ratio;Interpolazione lineare a tratti: nei nodi restituisce i dati
+Sovralimentazione;Lettura del campo del compressore;Portata oltre il pompaggio su portata di pompaggio;0.4999999999999994;ratio;;;0.999;;;;;ok;≤ 0.999 ratio;Spec 0027: oltre la linea di pompaggio il margine è negativo
+Sovralimentazione;Pressione di carico con la wastegate pneumatica;Pressione di carico;1.989745528309359;bar;2.01325;;;0.05;;-1.167;verde;ok;2.0133 ± 5 % bar;Taratura della wastegate del modello (spec 0027 AC-2)
+Sovralimentazione;Bilanci con la sovralimentazione;Errore del bilancio di energia;1.2167642047609754e-15;ratio;;;0.005;;;;;ok;≤ 0.005 ratio;Conservazione dell’energia (spec 0027 AC-4)
+Sovralimentazione;Bilanci con la sovralimentazione;Errore del bilancio di massa;2.3121435329271685e-14;ratio;;;0.005;;;;;ok;≤ 0.005 ratio;Conservazione della massa (spec 0027 AC-4)
+Sovralimentazione;Bilanci con la sovralimentazione;Potenza della turbina × ηm su potenza del compressore;0.999495570960895;ratio;1;;;0.01;;-0.05;verde;ok;1 ± 1 % ratio;Albero del turbo a regime: potenza netta nulla (spec 0027 AC-4)
+Sovralimentazione;Ritardo del turbo;Tempo al 90 % della salita;2.66;s;;0.5;3;;;;;ok;0.5 … 3 s;Intervallo tipico dei 1.4 turbo benzina a 2000 giri (spec 0027 AC-3)
+Sovralimentazione;Ritardo del turbo;Tempo con inerzia doppia su tempo base;2.3759398496240602;ratio;;1.3;;;;;;ok;≥ 1.3 ratio;Il ritardo nasce dall’inerzia dell’albero (spec 0027 AC-3)
+Sovralimentazione;Valvola di sfiato e pompaggio in rilascio;Margine minimo dal pompaggio con la valvola;0.9150159217119802;ratio;;0;;;;;;ok;≥ 0 ratio;Spec 0027 AC-5
+Sovralimentazione;Valvola di sfiato e pompaggio in rilascio;Margine minimo dal pompaggio senza valvola;-0.9869361608133363;ratio;;;0;;;;;ok;≤ 0 ratio;Spec 0027 AC-5
+Sovralimentazione;Wastegate a obiettivo;Pressione di carico media;1.599758420837499;bar;1.6;;;0.03;;-0.015;verde;ok;1.6 ± 3 % bar;Obiettivo del regolatore (spec 0027 AC-6)
+Sovralimentazione;Compressore volumetrico;Portata del volumetrico;0.09884301021475408;kg/s;0.09824751815473698;;;0.01;;0.606;verde;ok;0.098248 ± 1 % kg/s;Macchina volumetrica: ρ₁·V·n·ηv (spec 0027 AC-10)
+Sovralimentazione;Compressore volumetrico;Coppia assorbita;32.001972905073046;N*m;32.001972905073046;;;0.01;;0.0;verde;ok;32.002 ± 1 % N*m;Potenza su velocità angolare (spec 0027 AC-10)
+Sovralimentazione;Compressore volumetrico;Apertura del bypass al 20 % di farfalla;0.6666666666666666;ratio;;0.5;;;;;;ok;≥ 0.5 ratio;Bypass aperto a carico parziale (spec 0027 AC-10)
+Sovralimentazione;1.4 turbo: BMEP di catalogo e confronto con il tempo reale;Punto convergito;1;1;1;;;;0;0.0;verde;ok;1 ± 0 1;Spec 0027 AC-13
+Sovralimentazione;1.4 turbo: BMEP di catalogo e confronto con il tempo reale;BMEP a 3000 giri;18.91202299917218;bar;;18;24;;;;;ok;18 … 24 bar;Catalogo dei 1.4 turbo benzina: da 200 a 250 N·m, cioè da 18 a 22,6 bar (spec 0027 AC-11)
+Sovralimentazione;1.4 turbo: BMEP di catalogo e confronto con il tempo reale;Indice di detonazione con il controllo attivo;0.8534117985983989;1;;;1;;;;;ok;≤ 1 1;Spec 0027 AC-7
+Sovralimentazione;1.4 turbo: BMEP di catalogo e confronto con il tempo reale;Scostamento massimo dal tempo reale su tolleranza;0.24006021479871767;ratio;;;1;;;;;ok;≤ 1 ratio;Tolleranze REALTIME_TOLERANCES (10 grandezze, spec 0024)
+Combustibili;Rapporto stechiometrico dei combustibili;AFR stechiometrico: Benzina;14.610548122644225;1;14.6;;;0.015;;0.072;verde;ok;14.6 ± 1.5 % 1;Heywood, Internal Combustion Engine Fundamentals (1988), app. D
+Combustibili;Rapporto stechiometrico dei combustibili;AFR stechiometrico: Metanolo;6.47250085694507;1;6.47;;;0.015;;0.039;verde;ok;6.47 ± 1.5 % 1;Heywood, Internal Combustion Engine Fundamentals (1988), app. D
+Combustibili;Rapporto stechiometrico dei combustibili;AFR stechiometrico: Etanolo;9.00353263401567;1;9;;;0.015;;0.039;verde;ok;9 ± 1.5 % 1;Heywood, Internal Combustion Engine Fundamentals (1988), app. D
+Combustibili;Rapporto stechiometrico dei combustibili;AFR stechiometrico: Metano;17.236333392194634;1;17.2;;;0.015;;0.211;verde;ok;17.2 ± 1.5 % 1;Heywood, Internal Combustion Engine Fundamentals (1988), app. D
+Combustibili;Rapporto stechiometrico dei combustibili;AFR stechiometrico: Idrogeno;34.290984202750316;1;34.3;;;0.015;;-0.026;verde;ok;34.3 ± 1.5 % 1;Heywood, Internal Combustion Engine Fundamentals (1988), app. D
+Combustibili;Rapporto stechiometrico dei combustibili;AFR stechiometrico: E85 (85 % etanolo in volume);9.799769721251348;1;;9.5;10.2;;;;;ok;9.5 … 10.2 1;E85 dal 70 all’85 % di etanolo in volume (spec 0028 AC-1)
+Combustibili;Calore specifico del vapore dei combustibili;cp del vapore a 298 K: Metanolo;44.03943583199389;J/(mol*K);44.1;;;0.02;;-0.137;verde;ok;44.1 ± 2 % J/(mol*K);NIST Chemistry WebBook, cp del gas ideale a 298 K
+Combustibili;Calore specifico del vapore dei combustibili;cp del vapore a 298 K: Etanolo;65.30937046256986;J/(mol*K);65.6;;;0.02;;-0.443;verde;ok;65.6 ± 2 % J/(mol*K);NIST Chemistry WebBook, cp del gas ideale a 298 K
+Combustibili;Calore specifico del vapore dei combustibili;cp del vapore a 298 K: Metano;35.69219200138056;J/(mol*K);35.7;;;0.02;;-0.022;verde;ok;35.7 ± 2 % J/(mol*K);NIST Chemistry WebBook, cp del gas ideale a 298 K
+Combustibili;Calore specifico del vapore dei combustibili;cp del vapore a 298 K: Idrogeno;28.83789337929941;J/(mol*K);28.8;;;0.02;;0.132;verde;ok;28.8 ± 2 % J/(mol*K);NIST Chemistry WebBook, cp del gas ideale a 298 K
+Combustibili;Consumi e bilanci con ogni combustibile;λ globale: Metanolo;0.9966275064801888;1;1;;;0.02;;-0.337;verde;ok;1 ± 2 % 1;λ obiettivo della centralina (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;Combustibile × AFR stechiometrico / aria: Metanolo;1.0033839057199232;ratio;1;;;0.02;;0.338;verde;ok;1 ± 2 % ratio;Consumo coerente col rapporto stechiometrico (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;Rendimento effettivo rispetto alla benzina: Metanolo;1.019410766410044;ratio;1;;;0.2;;1.941;verde;ok;1 ± 20 % ratio;Spec 0028 AC-6
+Combustibili;Consumi e bilanci con ogni combustibile;Errore del bilancio energetico: Metanolo;1.0127435576766424e-15;ratio;;;0.005;;;;;ok;≤ 0.005 ratio;Primo principio sul ciclo (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;Errore del bilancio di massa: Metanolo;3.2907254394438654e-15;ratio;;;0.005;;;;;ok;≤ 0.005 ratio;Conservazione della massa sul ciclo (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;λ globale: Etanolo;0.9970928747946617;1;1;;;0.02;;-0.291;verde;ok;1 ± 2 % 1;λ obiettivo della centralina (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;Combustibile × AFR stechiometrico / aria: Etanolo;1.0029156012231428;ratio;1;;;0.02;;0.292;verde;ok;1 ± 2 % ratio;Consumo coerente col rapporto stechiometrico (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;Rendimento effettivo rispetto alla benzina: Etanolo;1.0148913125597092;ratio;1;;;0.2;;1.489;verde;ok;1 ± 20 % ratio;Spec 0028 AC-6
+Combustibili;Consumi e bilanci con ogni combustibile;Errore del bilancio energetico: Etanolo;4.480363924635464e-16;ratio;;;0.005;;;;;ok;≤ 0.005 ratio;Primo principio sul ciclo (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;Errore del bilancio di massa: Etanolo;1.7016133234383504e-16;ratio;;;0.005;;;;;ok;≤ 0.005 ratio;Conservazione della massa sul ciclo (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;λ globale: Metano;0.9965654004493443;1;1;;;0.02;;-0.343;verde;ok;1 ± 2 % 1;λ obiettivo della centralina (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;Combustibile × AFR stechiometrico / aria: Metano;1.00344643668053;ratio;1;;;0.02;;0.345;verde;ok;1 ± 2 % ratio;Consumo coerente col rapporto stechiometrico (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;Rendimento effettivo rispetto alla benzina: Metano;0.9710907284959054;ratio;1;;;0.2;;-2.891;verde;ok;1 ± 20 % ratio;Spec 0028 AC-6
+Combustibili;Consumi e bilanci con ogni combustibile;Errore del bilancio energetico: Metano;2.3808663985046087e-15;ratio;;;0.005;;;;;ok;≤ 0.005 ratio;Primo principio sul ciclo (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;Errore del bilancio di massa: Metano;8.794535524665811e-15;ratio;;;0.005;;;;;ok;≤ 0.005 ratio;Conservazione della massa sul ciclo (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;λ globale: Idrogeno;0.9922640700023767;1;1;;;0.02;;-0.774;verde;ok;1 ± 2 % 1;λ obiettivo della centralina (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;Combustibile × AFR stechiometrico / aria: Idrogeno;1.0077962411735868;ratio;1;;;0.02;;0.78;verde;ok;1 ± 2 % ratio;Consumo coerente col rapporto stechiometrico (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;Rendimento effettivo rispetto alla benzina: Idrogeno;0.9361209137915917;ratio;1;;;0.2;;-6.388;giallo;ok;1 ± 20 % ratio;Spec 0028 AC-6
+Combustibili;Consumi e bilanci con ogni combustibile;Errore del bilancio energetico: Idrogeno;1.6581385854819013e-15;ratio;;;0.005;;;;;ok;≤ 0.005 ratio;Primo principio sul ciclo (spec 0028 AC-6)
+Combustibili;Consumi e bilanci con ogni combustibile;Errore del bilancio di massa: Idrogeno;6.445300812394431e-15;ratio;;;0.005;;;;;ok;≤ 0.005 ratio;Conservazione della massa sul ciclo (spec 0028 AC-6)
+Combustibili;Coppia rispetto alla benzina;Coppia rispetto alla benzina: Metanolo;1.0421514620002321;ratio;;1;1.12;;;;;ok;1 … 1.12 ratio;Metanolo a iniezione indiretta: a λ 1 coppia pari o superiore alla benzina (spec 0028 AC-7)
+Combustibili;Coppia rispetto alla benzina;Coppia rispetto alla benzina: Etanolo;1.010492716715361;ratio;;0.98;1.1;;;;;ok;0.98 … 1.1 ratio;Etanolo a iniezione indiretta: coppia pari o poco superiore (spec 0028 AC-7)
+Combustibili;Coppia rispetto alla benzina;Coppia rispetto alla benzina: Metano;0.8316780542125782;ratio;;0.82;1;;;;;ok;0.82 … 1 ratio;Metano a iniezione indiretta: dal 10 al 15 % di coppia in meno per l’aria spostata (spec 0028 AC-7)
+Combustibili;Coppia rispetto alla benzina;Coppia rispetto alla benzina: Idrogeno;0.7335408401837176;ratio;;0.65;0.95;;;;;ok;0.65 … 0.95 ratio;Idrogeno a iniezione indiretta: circa il 30 % del volume della miscela è combustibile (spec 0028 AC-7)
+Combustibili;Velocità di combustione, raffreddamento e detonazione;Durata 10–90 % dell’idrogeno rispetto alla benzina;0.4121682605390902;ratio;;0.3;0.65;;;;;ok;0.3 … 0.65 ratio;Velocità laminare circa 6 volte quella della benzina, con la velocità turbolenta ∝ S_L^0,5 (spec 0028 AC-4)
+Combustibili;Velocità di combustione, raffreddamento e detonazione;Efficienza di combustione dell’idrogeno a λ 2,5;0.9690387285778359;ratio;;0.95;;;;;;ok;≥ 0.95 ratio;Idrogeno infiammabile fino a λ ≈ 10 (spec 0028 AC-4)
+Combustibili;Velocità di combustione, raffreddamento e detonazione;λ globale dell’idrogeno magro;2.475075856797476;1;2.5;;;0.03;;-0.997;verde;ok;2.5 ± 3 % 1;λ obiettivo 2,5 (spec 0028 AC-4)
+Combustibili;Velocità di combustione, raffreddamento e detonazione;Temperatura alla chiusura dell’aspirazione: benzina meno metanolo;34.789216438134076;K;;10;;;;;;ok;≥ 10 K;Calore di vaporizzazione per kg di aria 7 volte quello della benzina (spec 0028 AC-5)
+Combustibili;Velocità di combustione, raffreddamento e detonazione;Temperatura alla chiusura dell’aspirazione: metano meno benzina;9.577233651095298;K;;0;;;;;;ok;≥ 0 K;Il metano entra gassoso e non raffredda la carica (spec 0028 AC-5)
+Combustibili;Velocità di combustione, raffreddamento e detonazione;Indice di detonazione: metanolo su benzina;0.418109666281973;ratio;;;1;;;;;ok;≤ 1 ratio;RON 109 contro 95 (spec 0028 AC-8)
+Combustibili;Solutore stazionario: Metanolo;Punto convergito;1;1;1;;;;0;0.0;verde;ok;1 ± 0 1;Spec 0028 AC-11
+Combustibili;Solutore stazionario: Metanolo;Scostamento massimo dal tempo reale su tolleranza;0.18499427499610982;ratio;;;1;;;;;ok;≤ 1 ratio;Tolleranze REALTIME_TOLERANCES (10 grandezze, spec 0024)
+Combustibili;Solutore stazionario: Idrogeno;Punto convergito;1;1;1;;;;0;0.0;verde;ok;1 ± 0 1;Spec 0028 AC-11
+Combustibili;Solutore stazionario: Idrogeno;Scostamento massimo dal tempo reale su tolleranza;0.24441577726203675;ratio;;;1;;;;;ok;≤ 1 ratio;Tolleranze REALTIME_TOLERANCES (10 grandezze, spec 0024)
+Diesel;Ritardo di accensione di Hardenberg e Hase;Ritardo a 60 bar, 900 K, 6 m/s, cetano 50;2.4421348428285414;deg;2.44215;;;0.002;;-0.001;verde;ok;2.4421 ± 0.2 % deg;Heywood, Internal Combustion Engine Fundamentals (1988), eq. 10.37, calcolo a mano
+Diesel;Ritardo di accensione di Hardenberg e Hase;Ritardo a 40 bar, 800 K, 10 m/s, cetano 40;5.382496730725438;deg;5.38258;;;0.002;;-0.002;verde;ok;5.3826 ± 0.2 % deg;Heywood, Internal Combustion Engine Fundamentals (1988), eq. 10.37, calcolo a mano
+Diesel;Ritardo di accensione di Hardenberg e Hase;Nessuna accensione sotto 12,4 bar;0;1;0;;;;0;0.0;verde;ok;0 ± 0 1;Heywood, Internal Combustion Engine Fundamentals (1988), eq. 10.37
+Diesel;Diesel: avviamento e minimo;Tempo di avviamento;0.37800000000000006;s;;;2;;;;;ok;≤ 2 s;Requisito di prodotto (come il motore a benzina)
+Diesel;Diesel: avviamento e minimo;Regime di minimo (media su 2 s);799.9335935728808;rpm;800;;;;50;-0.008;verde;ok;800 ± 50 rpm;Obiettivo della centralina (spec 0029 AC-3)
+Diesel;2.0 diesel aspirato: pieno carico e consumo;BMEP a pieno carico;8.247854093217406;bar;;6.5;9;;;;;ok;6.5 … 9 bar;"Diesel aspirati a iniezione diretta: da 6,5 a 9 bar (Heywood cap. 15; spec 0029 AC-7)"
+Diesel;2.0 diesel aspirato: pieno carico e consumo;λ a pieno carico;1.44115519948104;1;;1.323;;;;;;ok;≥ 1.323 1;Limite di fumosità della centralina (spec 0029 AC-3, AC-7)
+Diesel;2.0 diesel aspirato: pieno carico e consumo;Pressione massima;96.68948607674915;bar;;60;110;;;;;ok;60 … 110 bar;Diesel aspirati a rapporto 18 (spec 0029 AC-7)
+Diesel;2.0 diesel aspirato: pieno carico e consumo;Ritardo di accensione del primo impulso;0.34;ms;;0.2;1;;;;;ok;0.2 … 1 ms;"Motore caldo a 2000 giri: da 0,2 a 1 ms (Heywood cap. 10; spec 0029 AC-7)"
+Diesel;2.0 diesel aspirato: pieno carico e consumo;Errore del bilancio energetico;1.5165107068350314e-15;ratio;;;0.005;;;;;ok;≤ 0.005 ratio;Primo principio sul ciclo (spec 0029 AC-7)
+Diesel;2.0 diesel aspirato: pieno carico e consumo;Errore del bilancio di massa;3.6537575479846306e-16;ratio;;;0.005;;;;;ok;≤ 0.005 ratio;Conservazione della massa sul ciclo (spec 0029 AC-7)
+Diesel;2.0 diesel aspirato: pieno carico e consumo;Consumo specifico a 2000 giri e 75 % di pedale;244.7273732658444;g/kWh;;200;250;;;;;ok;200 … 250 g/kWh;"Diesel aspirati a iniezione diretta (Heywood cap. 15; spec 0029 AC-7)"
+Diesel;Effetti dell’iniezione, comandati live;Ritardo della principale: senza pilota su con pilota;1.1;ratio;;1.001;;;;;;ok;≥ 1.001 ratio;La pilota scalda la carica e accorcia il ritardo della principale (spec 0029 AC-8)
+Diesel;Effetti dell’iniezione, comandati live;Gradiente massimo di pressione: senza pilota su con pilota;1.0804696802435099;ratio;;1.02;;;;;;ok;≥ 1.02 ratio;La pilota riduce il picco premiscelato (spec 0029 AC-8)
+Diesel;Effetti dell’iniezione, comandati live;Pressione massima: principale a 10° su principale a 2° prima del PMS;1.2552513987385845;ratio;;1.05;;;;;;ok;≥ 1.05 ratio;Anticipando l’iniezione la combustione si sposta verso il PMS (spec 0029 AC-8)
+Diesel;Effetti dell’iniezione, comandati live;Durata 10–90 %: rail a 1800 bar su rail a 600 bar;0.5241660563948097;ratio;;;0.85;;;;;ok;≤ 0.85 ratio;Più pressione, spray più veloce, mescolamento più rapido (spec 0029 AC-5, AC-8)
+Diesel;Mappe di iniezione della centralina, tarate live;Pressione massima: anticipo +4° su base;1.068879210393929;ratio;;1.03;;;;;;ok;≥ 1.03 ratio;Anticipando la principale la combustione si avvicina al PMS (spec 0037 AC-4)
+Diesel;Mappe di iniezione della centralina, tarate live;Temperatura allo scarico: anticipo +4° meno base;-6.95684645038051;K;;;-1;;;;;ok;≤ -1 K;Più espansione dopo la combustione, gas più freddi allo scarico (spec 0037 AC-4)
+Diesel;Mappe di iniezione della centralina, tarate live;Coppia media: quantità dimezzata su base;0.30083049208283347;ratio;;;0.7;;;;;ok;≤ 0.7 ratio;La coppia di un diesel segue la quantità iniettata (spec 0037 AC-4)
+Diesel;Mappe di iniezione della centralina, tarate live;Consumo del motore: quantità dimezzata su base;0.49966688874083953;ratio;;;0.7;;;;;ok;≤ 0.7 ratio;Il consumo segue la quantità iniettata (spec 0037 AC-4)
+Diesel;Mappe di iniezione della centralina, tarate live;Consumo misurato a misura assestata: quantità dimezzata su base;0.5014351330122494;ratio;;;0.7;;;;;ok;≤ 0.7 ratio;Il misuratore del banco segue il consumo con la sua costante di tempo (spec 0018, 0037 AC-4)
+Diesel;Mappe di iniezione della centralina, tarate live;MFB50: rail a 600 bar meno rail di partenza;4.116063597350568;deg;;0.5;;;;;;ok;≥ 0.5 deg;Meno pressione, mescolamento più lento, combustione più tarda (spec 0037 AC-4)
+Diesel;Mappe di iniezione della centralina, tarate live;Temperatura allo scarico: rail a 600 bar meno rail di partenza;16.508643433828638;K;;1;;;;;;ok;≥ 1 K;Combustione più tarda, gas più caldi allo scarico (spec 0037 AC-4)
+Diesel;Mappe di iniezione della centralina, tarate live;Limite di fumosità attivo con la quantità al 150 %;1;1;1;;;;0;0.0;verde;ok;1 ± 0 1;Il limite taglia la quantità sull’aria intrappolata (spec 0037 AC-5)
+Diesel;Mappe di iniezione della centralina, tarate live;λ con la quantità al 150 %;1.3401128150005366;1;;1.323;;;;;;ok;≥ 1.323 1;λ di fumosità della configurazione (spec 0037 AC-5)
+Diesel;Mappe di iniezione della centralina, tarate live;Limite di fumosità con la quantità al 60 %;0;1;0;;;;0;0.0;verde;ok;0 ± 0 1;Sotto il limite la quantità passa intera (spec 0037 AC-5)
+Diesel;1.6 turbodiesel: BMEP di catalogo;BMEP a 2500 giri e pieno carico;18.005611356577653;bar;;15;23;;;;;ok;15 … 23 bar;Turbodiesel common rail da 1,6 litri: da 200 a 290 N·m, cioè da 15,7 a 22,8 bar (spec 0029 AC-9)
+Diesel;1.6 turbodiesel: BMEP di catalogo;λ a pieno carico;1.3345649959612187;1;;1.323;;;;;;ok;≥ 1.323 1;Limite di fumosità della centralina (spec 0029 AC-3)
+Diesel;Solutore stazionario: 2.0 diesel aspirato;Punto convergito;1;1;1;;;;0;0.0;verde;ok;1 ± 0 1;Spec 0029 AC-11
+Diesel;Solutore stazionario: 2.0 diesel aspirato;Scostamento massimo dal tempo reale su tolleranza;0.40089570213103337;ratio;;;1;;;;;ok;≤ 1 ratio;Tolleranze REALTIME_TOLERANCES (10 grandezze, spec 0024)
+Emissioni;Fiamma adiabatica all’equilibrio;Metano, φ = 1;2225.2283096313477;K;2226;;;0.01;;-0.035;verde;ok;2226 ± 1 % K;Turns, An Introduction to Combustion (2000): fiamma adiabatica a pressione costante, 298 K e 1 atm
+Emissioni;Fiamma adiabatica all’equilibrio;Idrogeno, φ = 1;2380.467414855957;K;2383;;;0.01;;-0.106;verde;ok;2383 ± 1 % K;Turns, An Introduction to Combustion (2000): fiamma adiabatica a pressione costante, 298 K e 1 atm
+Emissioni;Velocità iniziale di formazione del NO;Rapporto modello / espressione semplificata a 2400 K;1.017530758910705;1;1;;;0.3;;1.753;verde;ok;1 ± 30 % 1;Heywood, Internal Combustion Engine Fundamentals (1988), § 11.2: velocità iniziale semplificata e costanti della tab. 11.1
+Emissioni;Velocità iniziale di formazione del NO;Rapporto modello / espressione semplificata a 2600 K;1.0082101786914912;1;1;;;0.3;;0.821;verde;ok;1 ± 30 % 1;Heywood, Internal Combustion Engine Fundamentals (1988), § 11.2: velocità iniziale semplificata e costanti della tab. 11.1
+Emissioni;Velocità iniziale di formazione del NO;Rapporto modello / espressione semplificata a 2800 K;1.0011527380699508;1;1;;;0.3;;0.115;verde;ok;1 ± 30 % 1;Heywood, Internal Combustion Engine Fundamentals (1988), § 11.2: velocità iniziale semplificata e costanti della tab. 11.1
+Emissioni;Benzina: emissioni con λ a piena farfalla;λ del massimo degli NOx;1.1;1;;1.03;1.2;;;;;ok;1.03 … 1.2 1;Heywood, Internal Combustion Engine Fundamentals (1988), § 11.2: massimo nel leggermente magro, φ ≈ 0,9
+Emissioni;Benzina: emissioni con λ a piena farfalla;NOx a λ 1;3711.1758000491436;ppm;;1000;4500;;;;;ok;1000 … 4500 ppm;Heywood, Internal Combustion Engine Fundamentals (1988), § 11.2
+Emissioni;Benzina: emissioni con λ a piena farfalla;CO a λ 0,9;3.4065395273043517;%;;1.5;4.5;;;;;ok;1.5 … 4.5 %;Heywood (1988), § 11.3: CO allo scarico in funzione di λ
+Emissioni;Benzina: emissioni con λ a piena farfalla;CO a λ 1,1;0.0016851980792219716;%;;;0.3;;;;;ok;≤ 0.3 %;Heywood (1988), § 11.3: CO allo scarico in funzione di λ
+Emissioni;Benzina: emissioni con λ a piena farfalla;CO a λ 0,9 su CO a λ 1;76.74978987620536;1;;2;;;;;;ok;≥ 2 1;Heywood (1988), § 11.3: CO allo scarico in funzione di λ
+Emissioni;Benzina: emissioni con λ a piena farfalla;HC a λ 1;2510.7348837374802;ppm C1;;1000;3500;;;;;ok;1000 … 3500 ppm C1;"Heywood (1988), § 11.4: 1000…3000 ppm C1 allo scarico dei motori a benzina; interstizi da Cheng et al., SAE 932708 (1993)"
+Emissioni;Benzina: emissioni con λ a piena farfalla;HC a λ 1,2 su HC a λ 1;0.7184722553819072;1;;;1;;;;;ok;≤ 1 1;Cheng et al., SAE 932708 (1993): meno combustibile nella miscela degli interstizi
+Emissioni;Benzina: emissioni con λ a piena farfalla;Fumosità a benzina;0;FSN;0;;;;0;0.0;verde;ok;0 ± 0 FSN;Miscela premiscelata con iniezione nel condotto: niente particolato (spec 0036)
+Emissioni;Benzina: NOx e HC con anticipo e carico;Anticipo tolto dal ritardo di MFB50;10.107545290864493;°;;8;12;;;;;ok;8 … 12 °;Centralina emulata (spec 0019): l’anticipo segue MFB50
+Emissioni;Benzina: NOx e HC con anticipo e carico;Riduzione degli NOx con circa 10° di anticipo in meno;21.683944021964365;%;;20;;;;;;ok;≥ 20 %;Heywood, Internal Combustion Engine Fundamentals (1988), § 11.2: effetto dell’anticipo
+Emissioni;Benzina: NOx e HC con anticipo e carico;HC con meno anticipo su HC all’anticipo della centralina;0.7622370764560026;1;;;1;;;;;ok;≤ 1 1;Heywood (1988), § 11.4: meno pressione massima, meno miscela negli interstizi
+Emissioni;Benzina: NOx e HC con anticipo e carico;NOx a carico basso su NOx a piena farfalla;0.584820022410454;1;;;0.8;;;;;ok;≤ 0.8 1;Heywood, Internal Combustion Engine Fundamentals (1988), § 11.2: più residui e meno pressione a carico basso
+Emissioni;Diesel: NOx, HC e fumo;NOx a pieno carico;1262.4739854918487;ppm;;400;2000;;;;;ok;400 … 2000 ppm;Heywood (1988), cap. 11: diesel a iniezione diretta senza EGR
+Emissioni;Diesel: NOx, HC e fumo;NOx con la principale anticipata di 4° su NOx di base;1.3275376123901972;1;;1.05;;;;;;ok;≥ 1.05 1;Heywood, Internal Combustion Engine Fundamentals (1988), § 11.2: anticipo dell’iniezione nei diesel
+Emissioni;Diesel: NOx, HC e fumo;NOx al 50 % di pedale su NOx a pieno carico;0.4050440880573656;1;;;0.8;;;;;ok;≤ 0.8 1;Heywood, Internal Combustion Engine Fundamentals (1988), § 11.2: carico nei diesel
+Emissioni;Diesel: NOx, HC e fumo;HC a pieno carico;199.95174987504862;ppm C1;;20;400;;;;;ok;20 … 400 ppm C1;Heywood (1988), cap. 11: diesel a iniezione diretta senza EGR
+Emissioni;Diesel: NOx, HC e fumo;Fumosità a pieno carico (λ di fumosità);2.0936332472440147;FSN;;0.3;4;;;;;ok;0.3 … 4 FSN;"Heywood (1988), cap. 11: diesel a iniezione diretta senza EGR; Hiroyasu e Kadota, SAE 760129 (1976)"
+Emissioni;Diesel: NOx, HC e fumo;Fumosità al 50 % di pedale su quella a pieno carico;0.3787012751845506;1;;;0.8;;;;;ok;≤ 0.8 1;Più ossigeno nel cilindro: il particolato si ossida di più (Hiroyasu)
+Emissioni;Diesel: NOx, HC e fumo;Fumosità con la principale anticipata su quella di base;0.948699643281606;1;;;1;;;;;ok;≤ 1 1;Compromesso NOx e fumo: anticipare scalda la carica e ossida il particolato
+Emissioni;Emissioni con combustibili senza carbonio e gassosi;CO con l’idrogeno;0;ppm;0;;;;0;0.0;verde;ok;0 ± 0 ppm;Spec 0036 AC-5
+Emissioni;Emissioni con combustibili senza carbonio e gassosi;HC con l’idrogeno;0;ppm;0;;;;0;0.0;verde;ok;0 ± 0 ppm;Spec 0036 AC-5
+Emissioni;Emissioni con combustibili senza carbonio e gassosi;Fumosità con l’idrogeno;0;FSN;0;;;;0;0.0;verde;ok;0 ± 0 FSN;Spec 0036 AC-5
+Emissioni;Emissioni con combustibili senza carbonio e gassosi;NOx con l’idrogeno;812.6375346105262;ppm;;100;;;;;;ok;≥ 100 ppm;Heywood, Internal Combustion Engine Fundamentals (1988), § 11.2: il NO termico non dipende dal carbonio
+Emissioni;Emissioni con combustibili senza carbonio e gassosi;Fumosità con il metano;0;FSN;0;;;;0;0.0;verde;ok;0 ± 0 FSN;Spec 0036 AC-5
+Emissioni;Le emissioni non cambiano il motore;Coppia media: differenza con e senza emissioni;0;SI;0;;;;0;0.0;verde;ok;0 ± 0 SI;Spec 0036 AC-8: l’osservatore non scrive sul gas
+Emissioni;Le emissioni non cambiano il motore;Portata d’aria: differenza con e senza emissioni;0;SI;0;;;;0;0.0;verde;ok;0 ± 0 SI;Spec 0036 AC-8: l’osservatore non scrive sul gas
+Emissioni;Le emissioni non cambiano il motore;Pressione massima: differenza con e senza emissioni;0;SI;0;;;;0;0.0;verde;ok;0 ± 0 SI;Spec 0036 AC-8: l’osservatore non scrive sul gas
