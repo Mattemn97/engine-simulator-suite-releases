@@ -15,29 +15,35 @@
     />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="img/banco-scuro.jpg" />
-    <meta name="theme-color" content="#0f1113" />
+    <meta name="theme-color" content="#6d4dff" />
     <link rel="icon" href="icona.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="stile.css" />
+    <script src="mf-theme.js"></script>
   </head>
   <body>
     <a class="salta" href="#contenuto">Vai al contenuto</a>
     <header class="testata">
       <div class="larghezza testata-riga">
-        <a class="marchio" href="#">
-          <img src="icona.svg" alt="" width="30" height="30" />
-          <span>Engine Simulator <em>Suite</em></span>
-        </a>
+        <div class="testata-sx">
+          <a class="tutti-progetti" href="https://mattemn97.github.io/" title="Torna al sito di Matteo Filippini">&larr; Tutti i progetti</a>
+          <a class="marchio" href="#">
+            <img src="icona.svg" alt="" width="30" height="30" />
+            <span>Engine Simulator <em>Suite</em></span>
+          </a>
+        </div>
         <nav aria-label="Sezioni">
           <a href="#cosa">Cosa fa</a>
           <a href="#numeri">I numeri</a>
           <a href="#pro">Pro</a>
           <a class="nav-scarica" href="#scarica">Scarica</a>
+          <button class="tema" id="mfTheme" type="button" aria-label="Cambia tema"><i class="fa-solid fa-circle-half-stroke"></i></button>
         </nav>
       </div>
     </header>
@@ -63,15 +69,18 @@
             <div><dt>entro il 5 % del riferimento</dt><dd data-metrica="verdi">145 su 148</dd></div>
           </dl>
           <figure class="cornice eroe-immagine">
-            <picture>
-              <source srcset="img/banco-chiaro.jpg" media="(prefers-color-scheme: light)" />
-              <img
+            <img class="solo-chiaro"
+                src="img/banco-chiaro.jpg"
+                width="1600"
+                height="960"
+                alt="Il banco di Engine Simulator Suite con il motore a 4000 giri e farfalla al 100 %: 190 N·m, 79,6 kW, grafico di regime e coppia e ciclo indicato del cilindro 1"
+              />
+            <img class="solo-scuro"
                 src="img/banco-scuro.jpg"
                 width="1600"
                 height="960"
                 alt="Il banco di Engine Simulator Suite con il motore a 4000 giri e farfalla al 100 %: 190 N·m, 79,6 kW, grafico di regime e coppia e ciclo indicato del cilindro 1"
               />
-            </picture>
             <figcaption>
               Schermata vera della 0.14.0: 2.0 aspirato di riferimento a 4000 giri e farfalla tutta aperta, 190 N·m e
               79,6 kW. Il ciclo indicato in basso è il diagramma pressione-volume del cilindro 1.
